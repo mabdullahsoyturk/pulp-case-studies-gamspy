@@ -1,0 +1,348 @@
+{
+  "models/whiskas_1.py": {
+    "source": "examples/WhiskasModel1.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.97,
+      "ChickenPercent": 34.0,
+      "BeefPercent": 66.0
+    }
+  },
+  "models/whiskas_2.py": {
+    "source": "examples/WhiskasModel2.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.52
+    }
+  },
+  "models/beer_distribution.py": {
+    "source": "examples/BeerDistributionProblem.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 8600.0
+    }
+  },
+  "models/beer_distribution_warehouse_extension.py": {
+    "source": "examples/BeerDistributionProblemWarehouseExtension.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 8600.0
+    }
+  },
+  "models/beer_distribution_competitor_extension.py": {
+    "source": "examples/BeerDistributionProblemCompetitorExtension.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 8300.0
+    }
+  },
+  "models/beer_distribution_resolve.py": {
+    "source": "examples/BeerDistributionProblem_resolve.py",
+    "kind": "executed",
+    "expected": {
+      "objectives": [
+        8600.0,
+        8630.0,
+        8660.0,
+        8690.0,
+        8720.0,
+        8750.0,
+        8780.0,
+        8810.0,
+        8840.0,
+        8870.0,
+        8900.0
+      ]
+    }
+  },
+  "models/american_steel.py": {
+    "source": "examples/AmericanSteelProblem.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 15005.0
+    }
+  },
+  "models/computer_plant.py": {
+    "source": "examples/ComputerPlantProblem.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 228100.0
+    }
+  },
+  "models/furniture.py": {
+    "source": "examples/furniture.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 3200.0
+    }
+  },
+  "models/sponge_roll_1.py": {
+    "source": "examples/SpongeRollProblem1.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 300.0
+    }
+  },
+  "models/sponge_roll_2.py": {
+    "source": "examples/SpongeRollProblem2.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 251.5
+    }
+  },
+  "models/sponge_roll_3.py": {
+    "source": "examples/SpongeRollProblem3.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 246.5
+    }
+  },
+  "models/sponge_roll_4.py": {
+    "source": "examples/SpongeRollProblem4.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 246.5
+    }
+  },
+  "models/sponge_roll_5_column_generation.py": {
+    "source": "examples/SpongeRollProblem5.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 246.5
+    }
+  },
+  "models/sudoku_1.py": {
+    "source": "examples/Sudoku1.py",
+    "kind": "executed",
+    "expected": {
+      "grid": [
+        "534678912",
+        "672195348",
+        "198342567",
+        "859761423",
+        "426853791",
+        "713924856",
+        "961537284",
+        "287419635",
+        "345286179"
+      ]
+    }
+  },
+  "models/sudoku_2.py": {
+    "source": "examples/Sudoku2.py",
+    "kind": "executed",
+    "expected": {
+      "n_solutions": 12,
+      "grids": [
+        [
+          "532678149",
+          "674195328",
+          "198342567",
+          "829761453",
+          "416853792",
+          "753924816",
+          "961537284",
+          "287419635",
+          "345286971"
+        ],
+        [
+          "532678419",
+          "674195328",
+          "198342567",
+          "829764153",
+          "416853792",
+          "753921846",
+          "961537284",
+          "287419635",
+          "345286971"
+        ],
+        [
+          "532678419",
+          "674195832",
+          "198342765",
+          "819764523",
+          "426853197",
+          "753921648",
+          "961537284",
+          "287419356",
+          "345286971"
+        ],
+        [
+          "532678491",
+          "674195832",
+          "198342765",
+          "819764523",
+          "426853917",
+          "753921648",
+          "961537284",
+          "287419356",
+          "345286179"
+        ],
+        [
+          "532678491",
+          "674195832",
+          "198342765",
+          "829761543",
+          "416853927",
+          "753924618",
+          "961537284",
+          "287419356",
+          "345286179"
+        ],
+        [
+          "532678491",
+          "674195832",
+          "198342765",
+          "829764513",
+          "416853927",
+          "753921648",
+          "961537284",
+          "287419356",
+          "345286179"
+        ],
+        [
+          "532678941",
+          "674195328",
+          "198342567",
+          "829761453",
+          "416853792",
+          "753924816",
+          "961537284",
+          "287419635",
+          "345286179"
+        ],
+        [
+          "534678129",
+          "672195348",
+          "198342567",
+          "829761453",
+          "416853792",
+          "753924816",
+          "961537284",
+          "287419635",
+          "345286971"
+        ],
+        [
+          "534678192",
+          "672195348",
+          "198342567",
+          "829761453",
+          "416853729",
+          "753924816",
+          "961537284",
+          "287419635",
+          "345286971"
+        ],
+        [
+          "534678192",
+          "672195348",
+          "198342567",
+          "859761423",
+          "426853719",
+          "713924856",
+          "961537284",
+          "287419635",
+          "345286971"
+        ],
+        [
+          "534678912",
+          "672195348",
+          "198342567",
+          "859761423",
+          "426853791",
+          "713924856",
+          "961537284",
+          "287419635",
+          "345286179"
+        ],
+        [
+          "534678921",
+          "672195348",
+          "198342567",
+          "829761453",
+          "416853792",
+          "753924816",
+          "961537284",
+          "287419635",
+          "345286179"
+        ]
+      ]
+    }
+  },
+  "models/gemstone_two_stage.py": {
+    "source": "examples/Two_stage_Stochastic_GemstoneTools.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 863.25
+    }
+  },
+  "models/wedding.py": {
+    "source": "examples/wedding.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 12.0
+    }
+  },
+  "models/wedding_initial.py": {
+    "source": "examples/wedding_initial.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 12.0
+    }
+  },
+  "models/test_1_small_lp.py": {
+    "source": "examples/test1.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 54.0,
+      "x": 4.0,
+      "y": -1.0,
+      "z": 6.0
+    }
+  },
+  "models/test_2_todd_knapsack.py": {
+    "source": "examples/test2.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 4190215.0
+    }
+  },
+  "models/test_3_unit_commitment.py": {
+    "source": "examples/test3.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 3208.957046884704
+    }
+  },
+  "models/test_4_two_stage_planning.py": {
+    "source": "examples/test4.py",
+    "kind": "executed",
+    "expected": {
+      "objective": -104.00000000000004
+    }
+  },
+  "models/test_5_market_split.py": {
+    "source": "examples/test5.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 2.9999990000000025
+    }
+  },
+  "models/test_7_sensitivity.py": {
+    "source": "examples/test7.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 54.0,
+      "reduced_cost": {
+        "x": 0.0,
+        "y": 12.0,
+        "z": 0.0
+      },
+      "shadow_price": {
+        "c1": -0.0,
+        "c2": 1.0,
+        "c3": 8.0
+      }
+    }
+  }
+}
